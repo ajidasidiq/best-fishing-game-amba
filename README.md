@@ -1,6 +1,8 @@
 # Last Light at Kestrel Pier
 
-[![make.fun](https://img.shields.io/badge/make.fun-best%20fishing%20game-3f6d5a)](https://make.fun)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/ajidasidiq/best-fishing-game-amba/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/ajidasidiq/best-fishing-game-amba/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 A complete little fishing game in plain canvas JavaScript — no build step,
 no network, no assets. Every fish, ripple and gull is drawn in code; every
